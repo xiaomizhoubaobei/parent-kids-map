@@ -26,7 +26,7 @@ npc:
         src: /assets/cbc.png
       slogan: 准备好改变您的开发方式了吗？
       prompt: 开干吧各位
-    - name: glm-5.2
+    - name: glm-5.3-flashx
       avatar:
         src: /assets/cbc.png
       slogan: 准备好改变您的开发方式了吗？

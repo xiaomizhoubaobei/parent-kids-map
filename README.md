@@ -25,7 +25,7 @@
 - `deepseek-v4.1-flash`
 - `glm-5.3`
 - `glm-5.3-flash`
-- `glm-5.2`
+- `glm-5.3-flashx`
 - `kimi-k3`
 - `hy4-preview`
 
