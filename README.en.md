@@ -27,6 +27,7 @@ Comment in an Issue or PR:
 - `glm-5.3-flash`
 - `glm-5.3-flashx`
 - `kimi-k3`
+- `space-bunny`
 - `hy4-preview`
 
 ## Resources
