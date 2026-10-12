@@ -28,6 +28,7 @@
 - `glm-5.3-flashx`
 - `kimi-k3`
 - `space-bunny`
+- `step-5-preview`
 - `hy4-preview`
 
 ## 相关资源
