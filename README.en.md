@@ -23,7 +23,7 @@ Comment in an Issue or PR:
 ## Supported Models
 
 - `deepseek-v4.1-flash`
-- `deepseek-v4.1-flash-1017`
+- `deepseek-flash`
 - `glm-5.3`
 - `glm-5.3-flash`
 - `glm-5.3-flashx`
