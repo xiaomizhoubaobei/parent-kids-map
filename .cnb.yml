@@ -18,7 +18,7 @@
           esac
 
           case "$CNB_NPC_NAME" in
-            deepseek-v4.1-flash | glm-5.3-flash | glm-5.3-flashx | space-bunny | step-5-preview)
+            deepseek-v4.1-flash | deepseek-v4.1-flash-1017 | glm-5.3-flash | glm-5.3-flashx | space-bunny | step-5-preview)
               echo "##[set-output NPC_SUPPORT_IMAGE=true]"
               ;;
             *)
@@ -55,7 +55,7 @@
           esac
 
           case "$CNB_NPC_NAME" in
-            deepseek-v4.1-flash | glm-5.3-flash | glm-5.3-flashx | space-bunny | step-5-preview)
+            deepseek-v4.1-flash | deepseek-v4.1-flash-1017 | glm-5.3-flash | glm-5.3-flashx | space-bunny | step-5-preview)
               echo "##[set-output NPC_SUPPORT_IMAGE=true]"
               ;;
             *)
@@ -76,6 +76,7 @@
 hy4-preview: *1m
 
 deepseek-v4.1-flash: *1m
+deepseek-v4.1-flash-1017: *1m
 # deepseek-v4-flash-vision-exp: *1m
 
 glm-5.3: *1m
