@@ -27,7 +27,6 @@
 - `glm-5.3`
 - `glm-5.3-flash`
 - `glm-5.3-flashx`
-- `kimi-k3`
 - `space-bunny`
 - `step-5-preview`
 - `hy4-preview`
