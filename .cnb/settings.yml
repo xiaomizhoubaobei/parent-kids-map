@@ -41,3 +41,13 @@ npc:
         src: /assets/cbc.png
       slogan: 准备好改变您的开发方式了吗？
       prompt: 开干吧各位
+    - name: mimo-v2.6-pro
+      avatar:
+        src: /assets/cbc.png
+      slogan: 准备好改变您的开发方式了吗？
+      prompt: 开干吧各位
+    - name: minimax-m3.1-flash
+      avatar:
+        src: /assets/cbc.png
+      slogan: 准备好改变您的开发方式了吗？
+      prompt: 开干吧各位

@@ -28,6 +28,8 @@ Comment in an Issue or PR:
 - `glm-5.3-flashx`
 - `space-bunny`
 - `step-5-preview`
+- `mimo-v2.6-pro`
+- `minimax-m3.1-flash`
 - `hy4-preview`
 
 ## Resources
