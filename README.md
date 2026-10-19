@@ -24,6 +24,7 @@
 
 - `deepseek-v4.1-flash`
 - `deepseek-flash`
+- `deepseek-v4-flash`
 - `glm-5.3`
 - `glm-5.3-flash`
 - `glm-5.3-flashx`
