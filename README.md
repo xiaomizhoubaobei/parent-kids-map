@@ -30,6 +30,8 @@
 - `step-5-preview`
 - `mimo-v2.6-pro`
 - `minimax-m3.1-flash`
+- `kimi-k3.1-pro`
+- `kimi-k3.1-pro-highspeed`
 - `hy4-preview`
 
 ## 相关资源
