@@ -17,12 +17,18 @@
               ;;
           esac
 
+          echo "##[set-output NPC_SUPPORT_IMAGE=false]"
           case "$CNB_NPC_NAME" in
-            deepseek-v4.1-flash | glm-5.3-flash | glm-5.3-flashx | space-bunny | step-5-preview | mimo-v2.6-pro | minimax-m3.1-flash | kimi-k3.1-pro | kimi-k3.1-pro-highspeed)
+            deepseek-v4.1-flash | \
+            glm-5.3-flash | \
+            glm-5.3-flashx | \
+            space-bunny | \
+            step-5-preview | \
+            mimo-v2.6-pro | \
+            minimax-m3.1-flash | \
+            kimi-k3.1-pro | \
+            kimi-k3.1-pro-highspeed)
               echo "##[set-output NPC_SUPPORT_IMAGE=true]"
-              ;;
-            *)
-              echo "##[set-output NPC_SUPPORT_IMAGE=false]"
               ;;
           esac
         exports:
@@ -54,12 +60,18 @@
               ;;
           esac
 
+          echo "##[set-output NPC_SUPPORT_IMAGE=false]"
           case "$CNB_NPC_NAME" in
-            deepseek-v4.1-flash | glm-5.3-flash | glm-5.3-flashx | space-bunny | step-5-preview | mimo-v2.6-pro | minimax-m3.1-flash | kimi-k3.1-pro | kimi-k3.1-pro-highspeed)
+            deepseek-v4.1-flash | \
+            glm-5.3-flash | \
+            glm-5.3-flashx | \
+            space-bunny | \
+            step-5-preview | \
+            mimo-v2.6-pro | \
+            minimax-m3.1-flash | \
+            kimi-k3.1-pro | \
+            kimi-k3.1-pro-highspeed)
               echo "##[set-output NPC_SUPPORT_IMAGE=true]"
-              ;;
-            *)
-              echo "##[set-output NPC_SUPPORT_IMAGE=false]"
               ;;
           esac
         exports:
