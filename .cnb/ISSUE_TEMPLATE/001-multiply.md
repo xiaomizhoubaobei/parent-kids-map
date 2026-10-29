@@ -1,6 +1,6 @@
 ---
 name: 体验专用 NPC 背九九乘法表
-about: 演示 NPC 背诵九九乘法表，创建 Issue 后自动开工
+about: NPC 背九九乘法表
 title: "体验专用 NPC 背九九乘法表"
 labels: 九九乘法表
 ---

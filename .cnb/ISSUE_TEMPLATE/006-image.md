@@ -1,6 +1,6 @@
 ---
 name: 体验专用 NPC 识别图片
-about: NPC 识别图片
+about: NPC 看图说话
 title: "体验专用 NPC 识别图片"
 labels: 识别图片
 ---

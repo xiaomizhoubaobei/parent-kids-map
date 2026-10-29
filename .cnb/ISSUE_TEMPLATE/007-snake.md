@@ -1,6 +1,6 @@
 ---
 name: 体验专用 NPC 在线生成贪吃蛇游戏
-about: 演示 NPC 直接产出可在线玩的贪吃蛇小游戏，创建 Issue 后自动开工
+about: NPC 做贪吃蛇游戏
 title: "体验专用 NPC 在线生成贪吃蛇游戏"
 labels: 贪吃蛇
 ---

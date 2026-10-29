@@ -1,6 +1,6 @@
 ---
 name: 体验专用 生成 NPC 的架构图
-about: 生成 NPC 的架构图
+about: 生成 NPC 架构图
 title: "体验专用 生成 NPC 的架构图"
 labels: 架构图
 ---
