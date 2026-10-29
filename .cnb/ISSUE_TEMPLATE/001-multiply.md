@@ -4,7 +4,7 @@ about: NPC 背九九乘法表
 title: "体验专用 NPC 背九九乘法表"
 labels: 九九乘法表
 ---
-@CodeBuddy @Bring/Agents/Genshin(可莉) 一起背九九乘法表，结果贴本 ISSUE。
+@CodeBuddy @Bring/Agents/Genshin(可莉) 一起背九九乘法表。
 
 要求：
 
@@ -12,6 +12,3 @@ labels: 九九乘法表
 - 代码块逐行对齐
 - 写 `a x b = 结果`，如 `3x5=15`
 - 每行项数递增，共 45 项，`1x1=1` → `9x9=81`
-- 不用行号，不用逗号分隔
-- 末尾说明：这套题能验证什么能力
-- 最后用中国算盘讲讲乘法表怎么记
