@@ -33,6 +33,7 @@ Comment in an Issue or PR:
 - `kimi-k3.1-pro`
 - `kimi-k3.1-pro-highspeed`
 - `hy4`
+- `hy4free`
 
 ## Resources
 

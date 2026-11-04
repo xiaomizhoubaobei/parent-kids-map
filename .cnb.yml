@@ -22,6 +22,7 @@ $:
             glm-5.3)
               ;;
             hy4 | \
+            hy4free | \
             deepseek-v4.1-flash | \
             glm-5.3-flash | \
             glm-5.3-flashx | \
