@@ -32,8 +32,8 @@ Comment in an Issue or PR:
 - `minimax-m3.1-flash`
 - `kimi-k3.1-pro`
 - `kimi-k3.1-pro-highspeed`
-- `hy4`
 - `hy4free`
+- `hy4`
 
 ## Resources
 
