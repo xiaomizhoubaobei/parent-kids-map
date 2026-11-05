@@ -5,6 +5,9 @@ $:
       stages:
       - name: set model
         script: |
+          echo "##[set-output NPC_MAX_TOKENS=48k]"
+          echo "##[set-output NPC_SUPPORT_IMAGE=false]"
+
           case "$CNB_NPC_NAME" in
             hy4)
               echo "##[set-output NPC_THINKING=high]"
@@ -17,7 +20,13 @@ $:
               ;;
           esac
 
-          echo "##[set-output NPC_SUPPORT_IMAGE=false]"
+          # hy4 与 hy4free 单独放开输出上限
+          case "$CNB_NPC_NAME" in
+            hy4 | hy4free)
+              echo "##[set-output NPC_MAX_TOKENS=64k]"
+              ;;
+          esac
+
           case "$CNB_NPC_NAME" in
             glm-5.3)
               ;;
@@ -37,12 +46,14 @@ $:
           esac
         exports:
           NPC_THINKING: NPC_THINKING
+          NPC_MAX_TOKENS: NPC_MAX_TOKENS
           NPC_SUPPORT_IMAGE: NPC_SUPPORT_IMAGE
       - name: run with npc
         type: npc:go
         options:
           model: ${CNB_NPC_NAME}
           contextWindow: 1m
+          maxTokens: $NPC_MAX_TOKENS
           thinkingLevel: $NPC_THINKING
           supportImage: $NPC_SUPPORT_IMAGE
 
