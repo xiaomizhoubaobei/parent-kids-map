@@ -34,6 +34,8 @@
 - `kimi-k3.1-pro-highspeed`
 - `hy4free`
 - `hy4`
+- `hy4flash`
+- `hy4flash-free`
 
 ## 相关资源
 
