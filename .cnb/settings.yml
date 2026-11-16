@@ -1,6 +1,16 @@
 npc:
   defaultRole: deepseek-v4.1-flash
   roles:
+    - name: hy4flash
+      avatar:
+        src: /assets/cbc.png
+      slogan: 准备好改变您的开发方式了吗？
+      prompt: 开干吧各位
+    - name: hy4flash-free
+      avatar:
+        src: /assets/cbc.png
+      slogan: 准备好改变您的开发方式了吗？
+      prompt: 开干吧各位
     - name: hy4free
       avatar:
         src: /assets/cbc.png
@@ -62,16 +72,6 @@ npc:
       slogan: 准备好改变您的开发方式了吗？
       prompt: 开干吧各位
     - name: kimi-k3.1-pro-highspeed
-      avatar:
-        src: /assets/cbc.png
-      slogan: 准备好改变您的开发方式了吗？
-      prompt: 开干吧各位
-    - name: hy4flash
-      avatar:
-        src: /assets/cbc.png
-      slogan: 准备好改变您的开发方式了吗？
-      prompt: 开干吧各位
-    - name: hy4flash-free
       avatar:
         src: /assets/cbc.png
       slogan: 准备好改变您的开发方式了吗？

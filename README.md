@@ -22,6 +22,8 @@
 
 ## 支持模型
 
+- `hy4flash`
+- `hy4flash-free`
 - `deepseek-v4.1-flash`
 - `glm-5.3`
 - `glm-5.3-flash`
@@ -34,8 +36,6 @@
 - `kimi-k3.1-pro-highspeed`
 - `hy4free`
 - `hy4`
-- `hy4flash`
-- `hy4flash-free`
 
 ## 相关资源
 
