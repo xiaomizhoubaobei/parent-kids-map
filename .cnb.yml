@@ -20,9 +20,9 @@ $:
               ;;
           esac
 
-          # hy4 与 hy4free 单独放开输出上限
+          # hy4 单独放开输出上限
           case "$CNB_NPC_NAME" in
-            hy4 | hy4free)
+            hy4)
               echo "##[set-output NPC_MAX_TOKENS=64k]"
               ;;
           esac
@@ -31,9 +31,7 @@ $:
             glm-5.3)
               ;;
             hy4 | \
-            hy4free | \
             hy4flash | \
-            hy4flash-free | \
             deepseek-v4.1-flash | \
             glm-5.3-flash | \
             glm-5.3-flashx | \

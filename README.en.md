@@ -23,7 +23,6 @@ Comment in an Issue or PR:
 ## Supported Models
 
 - `hy4flash`
-- `hy4flash-free`
 - `deepseek-v4.1-flash`
 - `glm-5.3`
 - `glm-5.3-flash`
@@ -34,7 +33,6 @@ Comment in an Issue or PR:
 - `minimax-m3.1-flash`
 - `kimi-k3.1-pro`
 - `kimi-k3.1-pro-highspeed`
-- `hy4free`
 - `hy4`
 
 ## Resources
