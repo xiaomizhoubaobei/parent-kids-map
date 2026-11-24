@@ -24,6 +24,7 @@ Comment in an Issue or PR:
 
 - `hy4-flash`
 - `deepseek-v4.1-flash`
+- `glm-5.4`
 - `glm-5.3`
 - `glm-5.3-flash`
 - `glm-5.3-flashx`

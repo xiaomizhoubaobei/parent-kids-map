@@ -28,6 +28,7 @@ $:
           esac
 
           case "$CNB_NPC_NAME" in
+            glm-5.4 | \
             glm-5.3)
               ;;
             hy4 | \
