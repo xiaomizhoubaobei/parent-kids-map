@@ -4,7 +4,7 @@ about: NPC 背九九乘法表
 title: "体验专用 NPC 背九九乘法表"
 labels: 九九乘法表
 ---
-@CodeBuddy @Bring/Agents/Genshin(可莉) 一起背九九乘法表。
+@CodeBuddy 背九九乘法表。
 
 要求：
 
