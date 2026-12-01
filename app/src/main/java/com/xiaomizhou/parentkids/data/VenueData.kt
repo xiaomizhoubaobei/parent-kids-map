@@ -1,7 +1,7 @@
 package com.xiaomizhou.parentkids.data
 
 /**
- * 活动点位与分类数据，迁移自 H5 版 data/venues.js。
+ * 活动点位与分类数据。
  * 新增分类只需在 CATEGORIES 中添加，筛选栏会自动渲染。
  */
 object VenueData {

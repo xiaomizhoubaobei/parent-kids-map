@@ -2,9 +2,7 @@
 
 在地图上发现身边的遛娃好去处：分类筛选、关键词搜索、按距离排序、本地收藏，一键唤起系统/高德/百度地图导航。
 
-这是 **Android 原生 Kotlin 应用**（非 H5），基于 ViewBinding + RecyclerView + osmdroid（OpenStreetMap）。
-
-> H5 版本仍在 `h5/` 目录保留，可继续用浏览器直接打开 `h5/index.html`；App 与 H5 共用同一份点位数据（迁移至 `VenueData.kt`）。
+这是 **Android 原生 Kotlin 应用**，基于 ViewBinding + RecyclerView + osmdroid（OpenStreetMap）。
 
 ## ✨ 功能
 
@@ -36,13 +34,12 @@
 .
 ├── app/
 │   ├── src/main/java/com/xiaomizhou/parentkids/
-│   │   ├── data/        # Venue 模型 + 12 个点位数据（原 H5 的 venues.js）
+│   │   ├── data/        # Venue 模型 + 12 个点位数据
 │   │   ├── ui/          # MainActivity、RecyclerView 适配器
 │   │   ├── map/         # 自定义地图标记
 │   │   └── util/        # 本地存储、距离与过滤工具
 │   ├── src/main/res/    # 布局、drawable、主题、图标
 │   └── build.gradle.kts
-├── h5/                  # 历史 H5 版本（保留供对照）
 ├── build.gradle.kts
 └── settings.gradle.kts
 ```

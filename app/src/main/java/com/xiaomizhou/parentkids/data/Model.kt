@@ -1,8 +1,7 @@
 package com.xiaomizhou.parentkids.data
 
 /**
- * 活动点位模型，字段与 H5 版 data/venues.js 保持一致。
- * 坐标为 WGS84 经纬度。
+ * 活动点位模型，坐标为 WGS84 经纬度。
  */
 data class Venue(
     val id: String,
