@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">遛娃地图</string>
+    <string name="app_subtitle">发现身边好玩的亲子活动</string>
+    <string name="search_hint">搜索地点、活动，如：公园 / 手工 / 科学</string>
+    <string name="locate_me">定位到我</string>
+    <string name="toggle_view">切换地图 / 列表</string>
+    <string name="list_view">列表模式</string>
+    <string name="map_view">地图模式</string>
+    <string name="empty_result">没有找到匹配的活动，换个关键词试试</string>
+    <string name="close">关闭详情</string>
+    <string name="route">🧭 到这去</string>
+    <string name="favorite">⭐ 收藏</string>
+    <string name="favorited">⭐ 已收藏</string>
+    <string name="detail_tip">温馨提示：出行前请电话确认开放时间，注意孩子的防晒与补水。</string>
+    <string name="favorite_added">已加入收藏 ⭐</string>
+    <string name="favorite_removed">已取消收藏</string>
+    <string name="locating">正在定位…</string>
+    <string name="locate_success">定位成功，已按距离排序</string>
+    <string name="locate_failed">定位失败，请检查定位权限与网络</string>
+    <string name="locate_denied">需要定位权限才能按距离排序，请在设置中授权</string>
+    <string name="map_unavailable">未安装地图应用，请在系统设置中选择默认地图</string>
+    <string name="permissions_denied">拒绝权限后部分功能不可用，可在设置中开启</string>
+    <string name="result_count">共 %1$d 个活动</string>
+    <string name="no_result">暂无结果</string>
+    <string name="search_result_title">搜索「%1$s」</string>
+    <string name="map_tile_source">© OpenStreetMap contributors</string>
+</resources>
