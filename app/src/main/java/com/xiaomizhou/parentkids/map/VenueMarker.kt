@@ -10,7 +10,7 @@ import com.xiaomizhou.parentkids.data.Venue
 import org.osmdroid.views.MapView
 import org.osmdroid.views.overlay.Marker
 
-/** 分类色圆点 + emoji 的地图标记，替代 H5 的 L.divIcon。 */
+/** 分类色圆点 + emoji 的地图标记。 */
 class VenueMarker(
     mapView: MapView,
     val venue: Venue,

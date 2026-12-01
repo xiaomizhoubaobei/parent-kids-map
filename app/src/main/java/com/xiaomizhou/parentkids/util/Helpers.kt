@@ -14,7 +14,7 @@ private const val KEY_FAVS = "favorites"
 private const val KEY_LAT = "last_lat"
 private const val KEY_LNG = "last_lng"
 
-/** 收藏与上次定位的本地存储，替代 H5 版 localStorage。 */
+/** 收藏与上次定位的本地存储。 */
 class Prefs(context: Context) {
     private val sp: SharedPreferences = context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 
