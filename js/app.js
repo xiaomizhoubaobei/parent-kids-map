@@ -19,7 +19,7 @@
   };
 
   var el = {};
-  var map, searchTimer, copyTimer;
+  var map, searchTimer;
   var markers = {};      // id -> { m, data }
   var meMarker = null;
 
