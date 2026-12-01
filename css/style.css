@@ -256,3 +256,20 @@ body{
   .detail{border-radius:22px;max-height:84vh}
   .sheet-handle{display:none}
 }
+
+/* ---------- 路线选择 ---------- */
+.route-menu{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px;
+}
+.route-menu[hidden]{display:none}
+.route-menu button{
+  border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;
+  padding:10px 8px;font-size:13px;cursor:pointer;transition:background .15s ease;
+}
+.route-menu button:active{background:#f4f4f8}
+
+/* ---------- 无障碍 ---------- */
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+  clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}

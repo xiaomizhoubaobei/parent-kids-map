@@ -23,7 +23,8 @@ window.CATEGORIES = [
   { key: 'art',    name: '手作艺术', icon: '🎨', color: '#e86aa6' },
   { key: 'sport',  name: '运动体能', icon: '⚽', color: '#f2953b' },
   { key: 'science',name: '科学探索', icon: '🔬', color: '#22a8c9' },
-  { key: 'library',name: '绘本阅读', icon: '📚', color: '#8b6bd8' }
+  { key: 'library',name: '绘本阅读', icon: '📚', color: '#8b6bd8' },
+  { key: 'fav',     name: '我的收藏', icon: '⭐', color: '#f0b429' }
 ];
 
 window.VENUES = [

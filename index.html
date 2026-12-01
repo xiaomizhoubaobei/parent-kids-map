@@ -4,24 +4,25 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
 <meta name="theme-color" content="#ff7b54" />
+<meta name="description" content="遛娃地图：发现身边好玩的亲子活动，地图筛选、搜索、收藏与路线导航一站搞定。" />
 <title>遛娃地图 · 亲子活动地图</title>
 <link rel="stylesheet" href="vendor/leaflet/css/leaflet.css" />
 <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <!-- 顶部搜索栏 -->
-  <header class="topbar">
+  <header class="topbar" id="topbar">
     <div class="brand">
-      <span class="brand-logo">🧸</span>
+      <span class="brand-logo" aria-hidden="true">🧸</span>
       <div class="brand-text">
         <strong>遛娃地图</strong>
         <small>发现身边好玩的亲子活动</small>
       </div>
     </div>
     <div class="search-box">
-      <span class="search-icon">🔍</span>
-      <input id="searchInput" type="search" placeholder="搜索地点、活动，如：公园 / 手工 / 科学" autocomplete="off" />
-      <button id="clearSearch" class="clear-btn" hidden aria-label="清空">✕</button>
+      <span class="search-icon" aria-hidden="true">🔍</span>
+      <input id="searchInput" type="search" placeholder="搜索地点、活动，如：公园 / 手工 / 科学" aria-label="搜索活动" autocomplete="off" />
+      <button id="clearSearch" class="clear-btn" hidden aria-label="清空搜索">✕</button>
     </div>
   </header>
 
@@ -31,26 +32,24 @@
   <!-- 地图 -->
   <main class="map-wrap">
     <div class="map-skeleton" aria-hidden="true"></div>
-    <div id="map"></div>
+    <div id="map" role="application" aria-label="亲子活动地图"></div>
 
-    <!-- 我的定位按钮 -->
-    <button id="locateBtn" class="fab locate" title="定位到我">📍</button>
-    <button id="listBtn" class="fab list-toggle" title="列表模式">📋</button>
+    <button id="locateBtn" class="fab locate" title="定位到我" aria-label="定位到我">📍</button>
+    <button id="listBtn" class="fab list-toggle" title="列表模式" aria-label="切换列表模式">📋</button>
 
-    <!-- 结果计数 -->
-    <div class="result-badge" id="resultBadge">加载中…</div>
+    <div class="result-badge" id="resultBadge" aria-live="polite">加载中…</div>
   </main>
 
   <!-- 底部卡片抽屉 -->
-  <section class="sheet" id="sheet">
-    <div class="sheet-handle" id="sheetHandle">
+  <section class="sheet" id="sheet" aria-label="活动卡片">
+    <div class="sheet-handle" id="sheetHandle" role="button" tabindex="0" aria-label="展开或收起卡片">
       <span></span>
     </div>
     <div class="sheet-body" id="cardList"></div>
   </section>
 
-  <!-- 底部导航（列表模式） -->
-  <section class="list-view" id="listView" hidden>
+  <!-- 列表模式 -->
+  <section class="list-view" id="listView" hidden aria-label="活动列表">
     <div class="list-head">
       <h2 id="listTitle">全部活动</h2>
       <span id="listCount"></span>
@@ -60,9 +59,9 @@
 
   <!-- 详情弹层 -->
   <div class="detail-mask" id="detailMask" hidden>
-    <article class="detail" id="detail">
-      <button class="detail-close" id="detailClose" aria-label="关闭">✕</button>
-      <div class="detail-cover" id="detailCover"></div>
+    <article class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <button class="detail-close" id="detailClose" aria-label="关闭详情">✕</button>
+      <div class="detail-cover" id="detailCover" aria-hidden="true"></div>
       <div class="detail-content">
         <div class="detail-head">
           <h2 id="detailTitle"></h2>
@@ -75,13 +74,20 @@
           <button class="btn primary" id="routeBtn">🧭 到这去</button>
           <button class="btn ghost" id="favBtn">⭐ 收藏</button>
         </div>
+        <div class="route-menu" id="routeMenu" hidden>
+          <button type="button" data-map="apple">Apple 地图</button>
+          <button type="button" data-map="osm">OpenStreetMap</button>
+          <button type="button" data-map="amap">高德地图（复制地址）</button>
+          <button type="button" data-map="baidu">百度地图（复制地址）</button>
+        </div>
         <p class="detail-tip" id="detailTip"></p>
       </div>
     </article>
   </div>
 
   <!-- 轻提示 -->
-  <div class="toast" id="toast" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="sr-only" id="liveRegion" aria-live="polite"></div>
 
   <script src="vendor/leaflet/js/leaflet.js"></script>
   <script src="data/venues.js"></script>
