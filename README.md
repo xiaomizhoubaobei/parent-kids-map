@@ -1,78 +1,55 @@
-# 🧸 遛娃地图 · 亲子活动地图 App
+# 🧸 遛娃地图 · 亲子活动地图 App（Android 原生版）
 
-一个开箱即用的**亲子活动地图 H5 应用**：在地图上发现身边的遛娃好去处，按分类筛选、关键字搜索、按距离排序，还能一键收藏与发起路线导航。
+在地图上发现身边的遛娃好去处：分类筛选、关键词搜索、按距离排序、本地收藏，一键唤起系统/高德/百度地图导航。
 
-纯前端实现，无需后端、无需构建，双击 `index.html` 即可运行。
+这是 **Android 原生 Kotlin 应用**（非 H5），基于 ViewBinding + RecyclerView + osmdroid（OpenStreetMap）。
 
-## ✨ 功能特性
+> H5 版本仍在 `h5/` 目录保留，可继续用浏览器直接打开 `h5/index.html`；App 与 H5 共用同一份点位数据（迁移至 `VenueData.kt`）。
 
-- 🗺️ **活动地图**：Leaflet + OpenStreetMap，免费瓦片，无需申请 Key
-- 🏷️ **分类筛选**：公园户外 / 博物馆 / 手作艺术 / 运动体能 / 科学探索 / 绘本阅读 / 我的收藏
-- 🔍 **模糊搜索**：名称、地址、标签、简介、适合年龄、价格全字段匹配
-- 📍 **附近排序**：一键定位，按距离从近到远排列，卡片与列表均显示距离
-- 🎴 **双视图**：地图模式（底部滑动卡片）+ 列表模式（按距离浏览）
-- 📄 **详情弹层**：开放时间、价格、适合年龄、评分、电话、标签与温馨提示
-- ⭐ **收藏**：本地存储收藏列表，可单独筛选
-- 🧭 **路线导航**：iOS 默认 Apple 地图、其他设备默认 OpenStreetMap；点「到这去」后再选高德/百度会复制地址（兼容 `file://` 打开场景）
-- 📱 **移动端优先**：安全区适配、抽屉手势、大按钮友好触控；桌面端自动切换为侧栏布局
+## ✨ 功能
 
-## 📂 目录结构
+- 🗺️ 原生地图：osmdroid / OpenStreetMap 瓦片，双指缩放、拖动、我的位置图层
+- 🏷️ 分类筛选：公园户外 / 博物馆 / 手作艺术 / 运动体能 / 科学探索 / 绘本阅读 / 我的收藏
+- 🔍 模糊搜索：名称、地址、标签、简介、价格、年龄全字段匹配，180ms 防抖
+- 📍 定位排序：运行时申请定位权限，按 Haversine 直线距离由近到远排序；上次位置本地保存
+- 🎴 地图 + 底部卡片抽屉 / 列表双视图，卡片点击直达详情
+- 📄 详情弹层：开放时间、价格、适合年龄、评分、电话、标签与温馨提示
+- ⭐ 收藏：SharedPreferences 持久化，可单独筛选收藏列表
+- 🧭 路线导航：系统默认地图（geo:）、高德、百度，一键复制地址
+
+## 🛠️ 构建
+
+环境：Android Studio（Ladybug 或更高）、JDK 17、Android SDK 35（自动通过 Gradle 下载依赖）。
+
+```bash
+./gradlew assembleDebug
+# 产物：app/build/outputs/apk/debug/app-debug.apk
+```
+
+也可用 Android Studio 直接打开项目根目录，点击 Run 安装到模拟器或真机。
+
+> 国内网络已配置阿里云 Maven 镜像优先；如在海外，可删除 `settings.gradle.kts` 中的 `maven.aliyun.com` 仓库。
+
+## 📂 结构
 
 ```
 .
-├── index.html                      # 页面结构（仓库根目录，双击即可打开）
-├── css/style.css                   # 样式（含移动端 / 桌面端响应式）
-├── js/app.js                       # 应用逻辑（地图、筛选、搜索、定位、收藏）
-├── data/venues.js                  # 活动点位数据（可自由替换）
-├── vendor/leaflet/                 # 内置 Leaflet（控件不依赖 CDN）
-│   ├── css/leaflet.css
-│   ├── js/leaflet.js
-│   └── images/
-└── README.md
+├── app/
+│   ├── src/main/java/com/xiaomizhou/parentkids/
+│   │   ├── data/        # Venue 模型 + 12 个点位数据（原 H5 的 venues.js）
+│   │   ├── ui/          # MainActivity、RecyclerView 适配器
+│   │   ├── map/         # 自定义地图标记
+│   │   └── util/        # 本地存储、距离与过滤工具
+│   ├── src/main/res/    # 布局、drawable、主题、图标
+│   └── build.gradle.kts
+├── h5/                  # 历史 H5 版本（保留供对照）
+├── build.gradle.kts
+└── settings.gradle.kts
 ```
 
-## 🚀 运行方式
+## ⚠️ 说明
 
-**方式一：直接打开**
-
-解压后双击仓库根目录的 `index.html`，用浏览器打开即可（Leaflet 已内置，地图瓦片与路线规划需要联网）。
-
-**方式二：本地服务（推荐，定位功能更稳定）**
-
-```bash
-python3 -m http.server 8080
-# 浏览器访问 http://localhost:8080
-```
-
-> 提示：浏览器定位（📍 按钮）在 `https://` 或 `localhost` 下才可用；用 `file://` 打开时定位会被浏览器拦截，此时仍可正常浏览与搜索。
-
-## 🛠️ 自定义数据
-
-编辑 `data/venues.js` 中的 `window.VENUES` 即可换成你所在城市的活动点位（`CATEGORIES` 已内置「我的收藏」入口，无需手动添加）：
-
-```js
-{ id:'v001', name:'朝阳公园儿童乐园', cat:'park',
-  tags:['攀爬','沙池'], lat:39.9425, lng:116.4758,
-  address:'北京市朝阳区朝阳公园南路1号',
-  hours:'06:00-21:00', price:'免费', age:'1-12岁',
-  rating:4.8, phone:'010-xxxx-xxxx', color:'#3fae6b',
-  desc:'超大草坪与组合滑梯…' }
-```
-
-- `cat` 取值对应 `window.CATEGORIES` 里的 `key`
-- `lat` / `lng` 为 WGS84 经纬度（可在地图右键「这是哪儿」获取）
-- 想新增分类，只需往 `CATEGORIES` 数组里加一项，筛选栏会自动渲染
-
-## ⚠️ 注意事项
-
-1. 地图瓦片来自 OpenStreetMap 公共服务，仅适合演示与轻量使用；正式上线请自建瓦片或切换商用地图服务。
-2. 距离为球面直线距离（Haversine），非实际路线距离。
-3. 收藏与上次定位保存在浏览器 `localStorage`，清理浏览器数据会丢失。
-4. 示例点位信息仅供演示，出行前请以场馆官方信息为准。
-5. Leaflet 已内置在 `vendor/leaflet/`，地图控件不依赖 CDN；但地图瓦片与路线规划仍需联网。
-
-## 📄 License
-
-MIT
-
-原项目来源：[cnb.cool/npc/CodeBuddy#529](https://cnb.cool/npc/CodeBuddy/-/issues/529)
+- 地图瓦片来自 OpenStreetMap 公共服务，正式上线请自建瓦片或切换商用服务（高德/腾讯地图 SDK）。
+- 定位权限为运行时申请；拒绝后仍可浏览、搜索，按评分排序。
+- 距离为球面直线距离（Haversine），非实际驾车/步行距离。
+- 点位数据仅供演示，出行前请以场馆官方信息为准。
